@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "` runs npm in the app folder of the web container,": "` يشغّل npm في مجلد التطبيق داخل حاوية الويب،",
+  "` says what the app is; `--npm": "` يعرض ما هو التطبيق؛ `--npm",
+  "` sets up webship-js with the React Admin step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات React Admin؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-react-admin-project.sh": "`bash cmd-react-admin-project.sh",
+  "`bash cmd-tools-react-admin-cli.sh": "`bash cmd-tools-react-admin-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "makes the skeleton with the simple REST data provider in a DDEV project of type generic (the web container capped at 1 GB), built for production and served at https://": "تنشئ الهيكل مع مزوّد بيانات REST البسيط في مشروع DDEV من النوع generic (حاوية الويب محدودة بـ 1 GB)، مبنيًا للإنتاج ومقدَّمًا على https://",
+  "React Admin": "React Admin",
+  "A builder for admins of the single-page admin framework React Admin (its skeleton, the test app and the default accounts), and the tools of its container": "منشئ للوحات إدارة إطار عمل لوحات الإدارة أحادي الصفحة React Admin (هيكله وتطبيق الاختبار والحسابات الافتراضية)، وأدوات حاويته"
+}
