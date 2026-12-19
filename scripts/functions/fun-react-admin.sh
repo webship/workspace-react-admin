@@ -315,6 +315,13 @@ function cancel_react_admin_users() {
   return ${rc} ;
 }
 
+# The core's cmd-tools-cancel-users.sh looks for cancel_<list>_users with the list's name as given
+# (react-admin), while cmd-tools-add-users.sh turns its dashes into underscores: this name answers the
+# first until the core does the same for both.
+function cancel_react-admin_users() {
+  cancel_react_admin_users ;
+}
+
 # What the test app holds, one line each: the accounts (user name, role) and the records of each resource.
 function react_admin_counts() {
   react_admin_exec 'cd /var/www/html && node bin/counts.mjs' ;

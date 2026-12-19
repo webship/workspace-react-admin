@@ -110,6 +110,14 @@ test('cancelling the default accounts asks the accounts tool to remove them, wit
   assert.doesNotMatch(recorded, /dD\.123123ddd/);
 });
 
+test('the core\'s cancel tool finds the plugin by the name of its list, dash included', () => {
+  const p = project('react-admin');
+  const log = path.join(p.root, 'ddev.log');
+  const r = bash('set_react_admin_users ; distribution_name=react-admin ; declare -f cancel_${distribution_name}_users > /dev/null && cancel_${distribution_name}_users', { WORKSPACE_ROOT: p.root, WORKSPACE_SCRIPTS: p.scripts, doc_name: 'dev', PROJECT_NAME: 'site1', DDEV_LOG: log });
+  assert.strictEqual(r.status, 0, r.stderr + r.stdout);
+  assert.match(fs.readFileSync(log, 'utf8'), /node bin\/accounts\.mjs remove administrator editor viewer/);
+});
+
 test('an app built without --install has no test app: the tools say so and change nothing', () => {
   const p = project('react-admin', false);
   const log = path.join(p.root, 'ddev.log');
